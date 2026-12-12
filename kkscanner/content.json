@@ -1,0 +1,171 @@
+{
+  "zh-Hans": {
+    "privacy": [
+      "KK扫描使用相机拍摄文档。通过系统相册或文件选择器导入时，应用只读取你选中的项目。拍摄、裁切、图像增强和导出均在设备上完成。",
+      "扫描文档和编辑记录保存在本机。iCloud 可用时，文档库会自动备份到你的私人 iCloud 存储，用于重新安装应用后恢复。KK扫描不会将扫描内容上传到开发者服务器，也不会收集使用数据或进行广告追踪。",
+      "点击「保存到本地」会生成一份可在「文件」中打开的成品。你选择分享时，iOS 会将所选文件交给你指定的接收方或应用。",
+      "文档和关联成品会留在本机，直到你删除。1.0 新版支持在设置中恢复最近 30 天内删除的文档，过期后在下次打开时清理。新备份排除已删除的文档。独立导出和分享的副本需在各自保存位置另行删除。",
+      "在系统设置中可撤销相机权限、关闭本 App 的 iCloud 访问或管理云端数据。关闭访问或删除 App 不会自动删除已有云端备份。卸载会清除本机 App 数据，重装前请核对最近成功备份，未上传的更改可能丢失。"
+    ],
+    "notice": "如需支持或申请删除往来邮件，请联系下方邮箱。邮件地址与来信仅用于处理请求，请勿发送敏感文档。",
+    "policy": "隐私协议",
+    "support": "联系开发者",
+    "help": "设置 → 使用帮助"
+  },
+  "zh-Hant": {
+    "privacy": [
+      "KK掃描使用相機拍攝文件。透過系統相簿或檔案選擇器匯入時，App 只會讀取你選取的項目。拍攝、裁切、影像增強和匯出都在裝置上完成。",
+      "掃描文件與編輯記錄儲存在裝置上。iCloud 可用時，文件庫會自動備份到你的私人 iCloud 儲存空間，供重新安裝 App 後還原。KK掃描不會將掃描內容上傳至開發者伺服器，也不會蒐集使用資料或進行廣告追蹤。",
+      "選擇「儲存到本機」會產生可在「檔案」中開啟的成品。你選擇分享時，iOS 會把所選檔案交給你指定的接收者或 App。",
+      "文件與關聯成品會保留在本機，直到你刪除。新版可在設定中復原最近 30 天刪除的文件，逾期後下次開啟時清除。新備份排除已刪除文件。匯出及分享的副本須另行刪除。",
+      "可在系統設定停用相機、關閉本 App 的 iCloud 存取或管理雲端資料。停用或刪除 App 不會自動刪除雲端備份。移除 App 會清除本機資料，請先確認最近備份，未上傳的變更可能遺失。"
+    ],
+    "notice": "如需支援或要求刪除往來郵件，請聯絡下方信箱。地址和內容僅用於處理要求，請勿寄送敏感文件。",
+    "policy": "隱私協議",
+    "support": "聯絡開發者",
+    "help": "設定 → 使用幫助"
+  },
+  "en": {
+    "privacy": [
+      "KKScanner uses the camera to scan documents. When you import from Photos or Files, the app reads only the items you select. Capture, cropping, image enhancement, and export take place on your device.",
+      "Your scans and edits are stored on your device. When iCloud is available, the document library is automatically backed up to your private iCloud storage so it can be restored after you reinstall the app. KKScanner does not upload scans to the developer’s servers, collect usage data, or track you for advertising.",
+      "Save to Files creates a separate copy you can open in Files. When you choose to share, iOS sends the selected files to the recipient or app you choose.",
+      "Documents and linked results stay on this device until deleted. Restore deleted documents in Settings for 30 days. Expired items are cleared on the next launch. New backups exclude deleted documents. Delete exported and shared copies separately at their destinations.",
+      "Use iOS Settings to revoke camera access, disable iCloud for this app or manage cloud data. Disabling access or deleting the app does not erase an existing cloud backup. Deleting the app clears local app data. Check your last backup first. Unuploaded changes may be lost."
+    ],
+    "notice": "For support or deletion of correspondence, email us below. We use your address and messages only to handle your request. Do not send sensitive documents.",
+    "policy": "Privacy Policy",
+    "support": "Contact developer",
+    "help": "Settings → How to Use"
+  },
+  "ja": {
+    "privacy": [
+      "KKScanner はカメラを使って書類をスキャンします。「写真」や「ファイル」から読み込む場合、アプリは選択した項目だけを読み取ります。撮影、切り抜き、画像補正、書き出しはすべて端末上で行います。",
+      "スキャンした書類と編集内容は端末に保存されます。iCloud が利用できる場合、アプリを再インストールした後に復元できるよう、書類ライブラリを個人の iCloud ストレージに自動でバックアップします。KKScanner はスキャンした書類を開発者のサーバーに送信せず、利用データの収集や広告目的の追跡も行いません。",
+      "「ファイル」に保存すると、「ファイル」アプリで開けるコピーが作成されます。共有を選ぶと、iOS は選択したファイルを指定した相手やアプリに渡します。",
+      "書類と関連ファイルは削除するまで端末に残ります。削除後30日間は設定で復元でき、期限後の次回起動時に消去されます。新しいバックアップには含まれません。書き出し・共有したコピーは保存先で削除してください。",
+      "設定でカメラ権限や iCloud をオフにし、クラウドのデータを管理できます。オフにしてもアプリを削除しても既存のクラウドバックアップは残ります。アプリ削除でローカルデータは失われます。事前にバックアップを確認してください。"
+    ],
+    "notice": "お問い合わせやメールの削除依頼は下記まで。アドレスと内容は対応のみに使用します。機密書類は送らないでください。",
+    "policy": "プライバシーポリシー",
+    "support": "開発者に連絡",
+    "help": "設定 → 使い方"
+  },
+  "ko": {
+    "privacy": [
+      "KKScanner는 카메라를 사용해 문서를 스캔합니다. 사진 또는 파일에서 가져올 때는 선택한 항목만 읽습니다. 촬영, 자르기, 이미지 향상, 내보내기는 모두 기기에서 처리됩니다.",
+      "스캔과 편집 내용은 기기에 저장됩니다. iCloud를 사용할 수 있으면 앱을 다시 설치한 후 복원할 수 있도록 문서 보관함을 개인 iCloud 저장 공간에 자동으로 백업합니다. KKScanner는 스캔을 개발자 서버에 업로드하거나 사용 데이터를 수집하지 않으며 광고 목적으로 추적하지 않습니다.",
+      "‘파일에 저장’을 선택하면 파일 앱에서 열 수 있는 별도의 사본이 생성됩니다. 공유를 선택하면 iOS가 선택한 파일을 지정한 수신자 또는 앱에 전달합니다.",
+      "문서와 연결된 결과물은 삭제할 때까지 기기에 남습니다. 삭제 후 30일간 설정에서 복구할 수 있으며 만료 후 다음 실행 때 지워집니다. 새 백업에는 제외됩니다. 내보내거나 공유한 사본은 저장 위치에서 따로 삭제하세요.",
+      "설정에서 카메라 권한과 iCloud 접근을 끄거나 클라우드 데이터를 관리할 수 있습니다. 끄거나 앱을 삭제해도 기존 클라우드 백업은 남습니다. 앱 삭제 시 기기 데이터가 지워지므로 먼저 백업을 확인하세요."
+    ],
+    "notice": "문의나 메일 삭제 요청은 아래 주소로 보내세요. 주소와 내용은 요청 처리에만 사용됩니다. 민감한 문서를 보내지 마세요.",
+    "policy": "개인정보 처리방침",
+    "support": "개발자에게 문의",
+    "help": "설정 → 사용 방법"
+  },
+  "fr": {
+    "privacy": [
+      "KKScanner utilise l’appareil photo pour numériser des documents. Lors d’un import depuis Photos ou Fichiers, l’app lit uniquement les éléments que vous sélectionnez. La capture, le recadrage, l’amélioration et l’export se font sur votre appareil.",
+      "Vos numérisations et leurs modifications restent sur votre appareil. Quand iCloud est disponible, la bibliothèque est sauvegardée automatiquement dans votre espace iCloud privé pour pouvoir être restaurée après la réinstallation de l’app. KKScanner n’envoie pas vos numérisations aux serveurs du développeur, ne collecte pas de données d’utilisation et ne vous suit pas à des fins publicitaires.",
+      "L’enregistrement dans Fichiers crée une copie que vous pouvez y ouvrir. Lorsque vous choisissez de partager un document, iOS remet les fichiers sélectionnés au destinataire ou à l’app de votre choix.",
+      "Les documents et résultats restent sur l’appareil jusqu’à leur suppression. Restaurez-les dans Réglages pendant 30 jours. Ils sont effacés à l’ouverture après expiration et exclus des nouvelles sauvegardes. Supprimez les copies exportées ou partagées séparément.",
+      "Dans Réglages, retirez l’accès à la caméra, désactivez iCloud ou gérez ses données. Désactiver l’accès ou supprimer l’app ne supprime pas la sauvegarde iCloud. La suppression de l’app efface les données locales. Vérifiez votre sauvegarde avant."
+    ],
+    "notice": "Pour une aide ou la suppression des échanges, écrivez-nous. Adresse et messages servent uniquement à traiter la demande. N’envoyez pas de documents sensibles.",
+    "policy": "Politique de confidentialité",
+    "support": "Contacter le développeur",
+    "help": "Réglages → Mode d’emploi"
+  },
+  "de": {
+    "privacy": [
+      "KKScanner verwendet die Kamera, um Dokumente zu scannen. Beim Import aus „Fotos“ oder „Dateien“ liest die App nur die ausgewählten Elemente. Aufnahme, Zuschnitt, Bildverbesserung und Export finden auf deinem Gerät statt.",
+      "Scans und Änderungen werden auf deinem Gerät gespeichert. Wenn iCloud verfügbar ist, sichert die App die Dokumentbibliothek automatisch in deinem privaten iCloud-Speicher, damit sie nach einer Neuinstallation wiederhergestellt werden kann. KKScanner lädt keine Scans auf die Server des Entwicklers hoch, erhebt keine Nutzungsdaten und verwendet kein Werbetracking.",
+      "„In ‚Dateien‘ sichern“ erstellt eine separate Kopie, die du in „Dateien“ öffnen kannst. Wenn du etwas teilst, übergibt iOS die ausgewählten Dateien an die von dir gewählte Person oder App.",
+      "Dokumente und Ergebnisse bleiben bis zum Löschen auf dem Gerät. Wiederherstellung in den Einstellungen für 30 Tage. Danach werden sie beim nächsten Start entfernt. Neue Sicherungen schließen sie aus. Exporte und geteilte Kopien separat löschen.",
+      "In iOS-Einstellungen Kamera und iCloud deaktivieren oder Cloud-Daten verwalten. Deaktivieren oder Löschen der App entfernt kein Cloud-Backup. Beim Löschen gehen lokale Daten verloren. Backup vorher prüfen."
+    ],
+    "notice": "Für Hilfe oder zum Löschen von Nachrichten schreiben Sie uns. Adresse und Inhalt dienen nur der Bearbeitung. Keine vertraulichen Dokumente senden.",
+    "policy": "Datenschutzerklärung",
+    "support": "Entwickler kontaktieren",
+    "help": "Einstellungen → Anleitung"
+  },
+  "es": {
+    "privacy": [
+      "KKScanner utiliza la cámara para escanear documentos. Cuando importas desde Fotos o Archivos, la app solo lee los elementos que seleccionas. La captura, el recorte, la mejora de imágenes y la exportación se realizan en el dispositivo.",
+      "Los escaneos y los cambios se guardan en el dispositivo. Cuando iCloud está disponible, la biblioteca se copia automáticamente en tu espacio privado de iCloud para poder restaurarla tras reinstalar la app. KKScanner no sube los escaneos a los servidores del desarrollador, no recopila datos de uso ni realiza seguimiento publicitario.",
+      "«Guardar en Archivos» crea una copia que puedes abrir en Archivos. Si decides compartir un documento, iOS entrega los archivos seleccionados al destinatario o a la app que elijas.",
+      "Los documentos y resultados se guardan hasta que los borres. Puedes recuperarlos en Ajustes durante 30 días. Se eliminan al abrir la app tras el vencimiento y se excluyen de las nuevas copias. Borra aparte lo exportado o compartido.",
+      "En Ajustes puedes revocar la cámara, desactivar iCloud o gestionar sus datos. Desactivar el acceso o eliminar la app no borra la copia en iCloud. Eliminar la app borra los datos locales. Comprueba la copia antes."
+    ],
+    "notice": "Para ayuda o borrar correos, escríbenos. Usamos la dirección y el mensaje solo para atender la solicitud. No envíes documentos confidenciales.",
+    "policy": "Política de privacidad",
+    "support": "Contactar al desarrollador",
+    "help": "Ajustes → Guía de uso"
+  },
+  "ru": {
+    "privacy": [
+      "KKScanner использует камеру для сканирования документов. При импорте из «Фото» или «Файлов» приложение читает только выбранные вами объекты. Съёмка, обрезка, улучшение и экспорт выполняются на устройстве.",
+      "Сканы и правки хранятся на устройстве. Когда iCloud доступен, библиотека автоматически копируется в ваше личное хранилище iCloud для восстановления после переустановки приложения. KKScanner не загружает сканы на серверы разработчика, не собирает данные об использовании и не отслеживает вас в рекламных целях.",
+      "Команда «Сохранить в „Файлы“» создаёт отдельную копию, которую можно открыть в «Файлах». Если вы решите поделиться документом, iOS передаст выбранные файлы указанному получателю или приложению.",
+      "Документы и результаты хранятся до удаления. Восстановление в настройках доступно 30 дней. Затем они очищаются при следующем запуске. Новые копии их не включают. Удаляйте экспортированные и отправленные копии отдельно.",
+      "В настройках отключите камеру или iCloud и управляйте данными. Отключение или удаление приложения не стирает копию в облаке. Удаление приложения стирает локальные данные. Сначала проверьте копию."
+    ],
+    "notice": "Для поддержки или удаления переписки напишите нам. Адрес и текст используются только для ответа. Не отправляйте конфиденциальные документы.",
+    "policy": "Политика конфиденциальности",
+    "support": "Связаться с разработчиком",
+    "help": "Настройки → Как пользоваться"
+  },
+  "uk": {
+    "privacy": [
+      "KKScanner використовує камеру для сканування документів. Під час імпорту з «Фото» або «Файлів» застосунок читає лише вибрані вами об’єкти. Знімання, обрізання, покращення й експорт виконуються на пристрої.",
+      "Скани та зміни зберігаються на пристрої. Коли iCloud доступний, бібліотека автоматично копіюється у ваше приватне сховище iCloud для відновлення після перевстановлення застосунку. KKScanner не завантажує скани на сервери розробника, не збирає дані про використання й не відстежує вас із рекламною метою.",
+      "Команда «Зберегти у „Файли“» створює окрему копію, яку можна відкрити у «Файлах». Якщо ви вирішите поділитися документом, iOS передасть вибрані файли вказаному отримувачу або застосунку.",
+      "Документи та результати зберігаються до видалення. Відновлення в налаштуваннях доступне 30 днів. Далі їх очищено під час наступного запуску. Нові копії їх не містять. Експортовані й надіслані копії видаляйте окремо.",
+      "У параметрах можна вимкнути камеру й iCloud та керувати даними. Вимкнення або видалення програми не стирає хмарну копію. Видалення стирає локальні дані. Спершу перевірте копію."
+    ],
+    "notice": "Щодо підтримки або видалення листування напишіть нам. Адресу й текст використовуємо лише для відповіді. Не надсилайте конфіденційних документів.",
+    "policy": "Політика конфіденційності",
+    "support": "Зв’язатися з розробником",
+    "help": "Налаштування → Як користуватися"
+  },
+  "hu": {
+    "privacy": [
+      "A KKScanner a kamerát használja a dokumentumok beolvasásához. A Fotók vagy a Fájlok appból történő importáláskor csak az általad kiválasztott elemeket olvassa be. A felvétel, a körülvágás, a képjavítás és az exportálás az eszközön történik.",
+      "A beolvasott dokumentumok és a módosítások az eszközödön maradnak. Ha elérhető az iCloud, a dokumentumtár automatikusan mentésre kerül a saját iCloud-tárhelyedre, hogy az app újratelepítése után visszaállítható legyen. A KKScanner nem tölti fel a dokumentumokat a fejlesztő szervereire, nem gyűjt használati adatokat, és nem követ hirdetési célból.",
+      "A „Mentés a Fájlokba” külön másolatot hoz létre, amelyet a Fájlok appban nyithatsz meg. Ha a megosztást választod, az iOS továbbítja a kijelölt fájlokat az általad kiválasztott címzettnek vagy appnak.",
+      "A dokumentumok és eredmények törlésig maradnak a készüléken. 30 napig visszaállíthatók a beállításokban, majd a következő indításkor törlődnek. Új mentésbe nem kerülnek. Az exportált és megosztott másolatokat külön törölje.",
+      "A beállításokban letilthatja a kamera és az iCloud elérését, kezelheti a felhő adatait. Letiltás vagy az app törlése nem törli a felhőmentést. Törléskor a helyi adatok elvesznek. Előbb ellenőrizze a mentést."
+    ],
+    "notice": "Segítségért vagy levelek törléséhez írjon nekünk. A címet és üzenetet csak a kéréshez használjuk. Ne küldjön bizalmas iratokat.",
+    "policy": "Adatvédelmi tájékoztató",
+    "support": "Kapcsolat a fejlesztővel",
+    "help": "Beállítások → Használati útmutató"
+  },
+  "vi": {
+    "privacy": [
+      "KKScanner dùng camera để quét tài liệu. Khi bạn nhập từ Ảnh hoặc Tệp, ứng dụng chỉ đọc những mục bạn chọn. Việc chụp, cắt viền, cải thiện ảnh và xuất tệp đều diễn ra trên thiết bị.",
+      "Bản quét và nội dung chỉnh sửa được lưu trên thiết bị. Khi có iCloud, thư viện tự động được sao lưu vào kho iCloud riêng của bạn để có thể khôi phục sau khi cài lại ứng dụng. KKScanner không tải bản quét lên máy chủ của nhà phát triển, không thu thập dữ liệu sử dụng và không theo dõi cho mục đích quảng cáo.",
+      "«Lưu vào Tệp» tạo một bản sao riêng mà bạn có thể mở trong ứng dụng Tệp. Khi bạn chọn chia sẻ, iOS sẽ gửi các tệp đã chọn đến người nhận hoặc ứng dụng bạn chỉ định.",
+      "Tài liệu và kết quả được lưu đến khi bạn xóa. Có thể khôi phục trong cài đặt trong 30 ngày. Mục hết hạn được xóa khi mở lại và không có trong bản sao lưu mới. Xóa riêng bản đã xuất hoặc chia sẻ.",
+      "Trong Cài đặt, thu hồi quyền camera, tắt iCloud hoặc quản lý dữ liệu đám mây. Tắt hoặc xóa ứng dụng không xóa bản sao trên iCloud. Xóa ứng dụng sẽ xóa dữ liệu cục bộ. Hãy kiểm tra bản sao trước."
+    ],
+    "notice": "Để được hỗ trợ hoặc xóa thư, hãy gửi email. Địa chỉ và thư chỉ dùng để xử lý yêu cầu. Đừng gửi tài liệu nhạy cảm.",
+    "policy": "Chính sách quyền riêng tư",
+    "support": "Liên hệ nhà phát triển",
+    "help": "Cài đặt → Hướng dẫn sử dụng"
+  },
+  "ar": {
+    "privacy": [
+      "يستخدم KKScanner الكاميرا لمسح المستندات. عند الاستيراد من «الصور» أو «الملفات»، يقرأ التطبيق العناصر التي تختارها فقط. يتم الالتقاط والاقتصاص وتحسين الصور والتصدير على جهازك.",
+      "تُحفظ المستندات الممسوحة والتعديلات على جهازك. عند توفر iCloud، تُنسخ مكتبة المستندات تلقائيًا إلى مساحة iCloud الخاصة بك لاستعادتها بعد إعادة تثبيت التطبيق. لا يرفع KKScanner المستندات إلى خوادم المطوّر، ولا يجمع بيانات الاستخدام، ولا يتتبعك لأغراض إعلانية.",
+      "يُنشئ خيار «حفظ في تطبيق الملفات» نسخة منفصلة يمكنك فتحها في تطبيق «الملفات». وعندما تختار المشاركة، يسلّم iOS الملفات المحددة إلى الشخص أو التطبيق الذي تختاره.",
+      "تبقى المستندات والنتائج على الجهاز حتى حذفها. يمكن استعادتها من الإعدادات خلال 30 يومًا ثم تُزال عند التشغيل التالي. لا تُدرج المحذوفات في النسخ الجديدة. احذف النسخ المصدّرة والمشاركة بشكل منفصل.",
+      "من الإعدادات يمكنك إلغاء إذن الكاميرا وإيقاف iCloud وإدارة بياناته. الإيقاف أو حذف التطبيق لا يمحو النسخة السحابية. حذف التطبيق يمحو البيانات المحلية فتحقق من النسخة أولًا."
+    ],
+    "notice": "للدعم أو حذف المراسلات راسلنا أدناه. نستخدم العنوان والرسالة لمعالجة الطلب فقط. لا ترسل مستندات حساسة.",
+    "policy": "سياسة الخصوصية",
+    "support": "التواصل مع المطور",
+    "help": "الإعدادات → دليل الاستخدام"
+  }
+}
